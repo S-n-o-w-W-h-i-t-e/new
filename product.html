@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy"
+    content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; frame-src https://www.google.com;">
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="template.css">
+  <title>Products</title>
+</head>
+<body data-page="products">
+  <header id="site-header"></header>
+  <main class="catalog-page">
+    <div id="search-container">
+      <input type="search" id="search-bar" placeholder="Search products..." aria-label="Search products">
+      <button type="button" id="clear-search" aria-label="Clear search">✖</button>
+    </div>
+    <div id="catalog"></div>
+    <section class="cart" id="cart-container">
+      <h2>Cart</h2>
+      <ul id="cart-list"></ul>
+      <p id="cart-total"></p>
+      <p id="delivery-msg"></p>
+      <input type="text" id="customer-name" placeholder="Your name" autocomplete="name">
+      <small class="error" id="name-error"></small>
+      <input type="tel" id="customer-phone" placeholder="Phone number" autocomplete="tel">
+      <small class="error" id="phone-error"></small>
+      <input type="text" id="customer-address" placeholder="Address with 6-digit PIN code" autocomplete="street-address">
+      <small class="error" id="address-error"></small>
+      <button type="button" id="order-btn">Order via WhatsApp</button>
+      <small class="error" id="cart-error"></small>
+    </section>
+    <a href="#cart-container" id="ShowCart" aria-label="Go to cart">🛒<span id="cart-badge" hidden>0</span></a>
+  </main>
+  <footer id="site-footer"></footer>
+  <a href="#" id="backToTop" aria-label="Back to top">↑</a>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

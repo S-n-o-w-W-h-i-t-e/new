@@ -1,0 +1,18 @@
+{
+  "name": "Varassiar Chips",
+  "short_name": "Varassiar",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#E5D9F2",
+  "description": "Buy authentic Kerala snacks & chips from Varassiar! Order online and get fresh homemade banana chips, murukku, and more.",
+  "icons": [
+    {
+      "src": "images/diflogo.webp",
+      "sizes": "512x512",
+      "type": "image/webp",
+      "purpose": "any"
+    }
+  ]
+}
